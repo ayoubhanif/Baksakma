@@ -1,0 +1,23 @@
+boksakma/
+├── public/
+│   └── manifest.json
+├── components/
+│   ├── Header.tsx
+│   ├── icons.tsx
+│   └── ShareModal.tsx
+├── hooks/
+│   └── useBoksak.ts
+├── pages/
+│   ├── Dashboard.tsx
+│   ├── FinanceTracker.tsx
+│   └── GroupDetail.tsx
+├── App.tsx
+├── constants.ts
+├── index.css
+├── index.html
+├── index.tsx
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── types.ts
+└── vite.config.ts
